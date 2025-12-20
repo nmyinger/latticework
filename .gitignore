@@ -1,4 +1,6 @@
 # Python virtual environments
 venv/
-.env/
 .venv/
+archive/
+lib/
+.env

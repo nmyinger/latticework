@@ -1,0 +1,564 @@
+{
+  "meta": {
+    "generated_at": "2025-12-20T04:40:02.762437+00:00",
+    "version": "0.1"
+  },
+  "nodes": [
+    {
+      "id": "concept_000001",
+      "type": "concept",
+      "title": "Marketing Feedback Loops",
+      "summary": "A structured cycle of hypothesis \u2192 campaign/action \u2192 measurement \u2192 learning \u2192 iteration used to determine what works in marketing.",
+      "mechanism": "Turns marketing into an iterative learning system by linking actions to measurable outcomes and feeding results back into next decisions.",
+      "predictions": [
+        "Shorter measurement cycles increase learning velocity and reduce spend on ineffective tactics.",
+        "Clear hypotheses reduce post-hoc rationalization and activity-proxy reporting."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Define hypothesis and success metric before launch.",
+        "Instrument tracking and attribution for the chosen metric.",
+        "Hold regular review sessions to decide keep/kill/iterate."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "mm_000002",
+      "type": "mental_model",
+      "title": "Feedback Latency Bias (Activity Over Outcomes)",
+      "summary": "When outcome feedback is delayed or low-resolution, teams drift toward optimizing visible activity/output rather than true outcomes/quality.",
+      "mechanism": "Slow or noisy feedback increases uncertainty about what works; people substitute proxy signals (busyness, output volume, status updates). Without rapid error-correction, quality drift accumulates while activity appears to improve.",
+      "predictions": [
+        "Longer feedback cycles correlate with higher output metrics but weaker outcome/quality metrics.",
+        "Teams with only periodic status signals will show more scope creep and rework once real outcomes are measured.",
+        "Shortening feedback cycles increases hypothesis clarity and reduces variance in quality."
+      ],
+      "signals": [
+        "Weekly status updates are the primary performance signal.",
+        "Rising throughput with stagnant/declining customer or quality metrics.",
+        "Late discovery of defects/misalignment (end-of-cycle surprises)."
+      ],
+      "anti_signals": [
+        "Near-real-time outcome telemetry and frequent customer validation.",
+        "Stable or improving quality alongside increased output."
+      ],
+      "actions": [
+        "Shorten feedback cycles (ship smaller, measure sooner).",
+        "Define a lead metric tied to outcomes (not activity) and review deltas weekly.",
+        "Require explicit hypotheses for work items and close the loop with post-measurement reviews."
+      ],
+      "failure_modes": [
+        "Over-optimizing for speed can reduce reflection and increase local maxima.",
+        "Choosing a lead metric that is still a proxy can recreate activity bias."
+      ],
+      "tags": [
+        "feedback",
+        "metrics",
+        "execution",
+        "quality"
+      ],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "question_000001",
+      "type": "question",
+      "title": "Gene vs McFlyin: Which collaborator best optimizes our marketing feedback loops?",
+      "summary": "A decision framing question to choose between Gene Chunyayev and Bobby McFlyin' based on who will produce faster, clearer, outcome-linked marketing learning cycles.",
+      "mechanism": "Translate the collaborator choice into testable criteria tied to feedback-loop speed/quality (hypothesis clarity, lead-metric instrumentation, iteration cadence). Compare candidates by predicted impact on loop latency and signal quality rather than activity volume.",
+      "predictions": [
+        "The better choice will propose explicit hypotheses, define lead metrics, and set a short iteration cadence (e.g., weekly experiments) with clear stop/continue rules.",
+        "If the wrong choice is made, the team will drift toward activity proxies (meetings, updates) and experience longer feedback latency with ambiguous outcomes."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Run a 1\u20132 week paid pilot with each candidate using the same brief; score on: hypothesis clarity, lead-metric plan, time-to-first-result, and learning quality.",
+        "Require a one-page experiment plan: target segment, offer, channel, lead metric, expected effect size, and decision rule.",
+        "Prefer the candidate who reduces reliance on status updates and increases outcome-linked signals."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "mm_000001",
+      "type": "mental_model",
+      "title": "Feedback Loop Optimization",
+      "summary": "When feedback loops are slow, teams tend to focus on activity rather than meaningful outcomes, leading to a decline in quality.",
+      "mechanism": "Shorter feedback cycles encourage teams to test hypotheses quickly and make necessary adjustments, improving overall performance.",
+      "predictions": [
+        "Teams with shorter feedback loops will produce higher quality outputs.",
+        "Frequent reviews will lead to better alignment with goals."
+      ],
+      "signals": [
+        "Increased clarity in team objectives.",
+        "More frequent and actionable feedback."
+      ],
+      "anti_signals": [
+        "Long intervals between feedback.",
+        "Focus on quantity of work rather than quality."
+      ],
+      "actions": [
+        "Shorten feedback cycles.",
+        "Define a lead metric to measure progress.",
+        "Review performance deltas weekly."
+      ],
+      "failure_modes": [
+        "Ignoring feedback due to established habits.",
+        "Overemphasis on metrics without context."
+      ],
+      "tags": [
+        "feedback",
+        "team dynamics",
+        "performance"
+      ],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "person_000002",
+      "type": "person",
+      "title": "Gene Chunyayev",
+      "summary": "Referenced as being weak at feedback loops; worked with Nikolai Yinger.",
+      "mechanism": "N/A (person entity).",
+      "predictions": [
+        "May rely on status updates/activity proxies rather than outcome feedback."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Use as an internal counterexample to diagnose feedback-latency failure patterns."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "cs_000001",
+      "type": "case_study",
+      "title": "Weekly Status Updates as Primary Signal",
+      "summary": "A team uses weekly status updates as the main feedback channel; output increases while quality drifts.",
+      "mechanism": "Status updates reward visible activity; delayed outcome feedback prevents timely correction, allowing quality drift.",
+      "predictions": [
+        "Increased throughput without corresponding improvement in outcome metrics.",
+        "Quality issues discovered late and addressed via rework."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Introduce lead metrics and shorten delivery/measurement cycles.",
+        "Review outcome deltas weekly, not just activity."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "heuristic_000001",
+      "type": "heuristic",
+      "title": "Shorten the Loop, Clarify the Hypothesis",
+      "summary": "If outcomes are unclear, reduce cycle time and force explicit hypotheses to enable faster correction.",
+      "mechanism": "Short cycles increase the number of learning iterations per unit time; explicit hypotheses make measurement interpretable and reduce post-hoc rationalization.",
+      "predictions": [
+        "Teams adopting this heuristic will detect misalignment earlier and reduce rework.",
+        "Decision quality improves when each iteration has a stated expected outcome."
+      ],
+      "signals": [
+        "Work items lack a stated expected impact.",
+        "Learning happens only at the end of large batches."
+      ],
+      "anti_signals": [
+        "Iterations already small with clear expected impacts and measured results."
+      ],
+      "actions": [
+        "For each deliverable, write: 'We believe X will move Y by Z because\u2026'",
+        "Timebox experiments and review results on a fixed cadence."
+      ],
+      "failure_modes": [
+        "Excessive fragmentation can create coordination overhead.",
+        "Hypotheses can become performative if not tied to real measurement."
+      ],
+      "tags": [
+        "iteration",
+        "hypotheses",
+        "learning"
+      ],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "person_000003",
+      "type": "person",
+      "title": "Bobby McFlyin'",
+      "summary": "Collaborator of Nikolai Yinger who struggled to design and use effective feedback loops.",
+      "mechanism": "Tends to rely on coarse, delayed signals (e.g., periodic status updates) and activity proxies, reducing error-correction speed and weakening hypothesis clarity.",
+      "predictions": [
+        "Will report high activity/throughput while outcome metrics stagnate or drift.",
+        "Will prefer weekly (or longer) check-ins over instrumented, continuous feedback.",
+        "Will resist or underuse lead metrics and rapid review of deltas."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Introduce a single lead metric tied to the desired outcome and review deltas weekly.",
+        "Shorten cycle time (daily/continuous where possible) and require explicit hypotheses for each change.",
+        "Add lightweight instrumentation/QA gates to create faster quality signals."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "person_000004",
+      "type": "person",
+      "title": "Artem Klisheiko",
+      "summary": "Marketing lead who introduced the Blue Ocean concept to structure marketing feedback loops around what works vs. what doesn't.",
+      "mechanism": "Applies a strategic framing (Blue Ocean) to define clearer hypotheses and success criteria, then uses feedback loops to test and iterate marketing actions against those criteria.",
+      "predictions": [
+        "Marketing experiments will be framed around differentiation/untapped demand rather than incremental competition.",
+        "Teams will converge faster on effective channels/messages because success criteria are clearer."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Introduce Blue Ocean framing in campaign planning.",
+        "Define explicit hypotheses and measurable outcomes for each marketing initiative.",
+        "Run short-cycle experiments and review results on a fixed cadence."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "person_000001",
+      "type": "person",
+      "title": "Nikolai Yinger",
+      "summary": "Referenced as being strong at feedback loops.",
+      "mechanism": "N/A (person entity).",
+      "predictions": [
+        "Likely advocates shorter feedback cycles and outcome-linked metrics."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Use as an internal example/case reference for effective feedback-loop practice."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "principle_000001",
+      "type": "principle",
+      "title": "Lead Metrics Over Activity Proxies",
+      "summary": "Prefer leading indicators that predict outcomes over measures of busyness when steering work.",
+      "mechanism": "Lead metrics provide earlier, higher-signal feedback than activity counts, enabling faster correction and reducing drift caused by delayed outcome signals.",
+      "predictions": [
+        "Teams using lead metrics will detect quality drift earlier than teams using status/activity reporting.",
+        "When lead metrics are absent, activity measures will become de facto targets (Goodharting)."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Define 1\u20133 lead metrics that causally precede the outcome and instrument them.",
+        "Review metric deltas on a fixed cadence and tie decisions to observed changes.",
+        "Retire or demote activity metrics unless they are validated predictors."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "mm_000003",
+      "type": "mental_model",
+      "title": "Blue Ocean Strategy (Create Uncontested Market Space)",
+      "summary": "Compete by creating new demand in uncontested spaces rather than fighting rivals in existing markets; used to guide what to test and measure in marketing feedback loops.",
+      "mechanism": "Shifts search/experimentation toward differentiation and value innovation; narrows hypotheses to unique value propositions and new segments, improving signal quality in feedback loops.",
+      "predictions": [
+        "Campaigns emphasizing unique value propositions will outperform me-too messaging in crowded channels.",
+        "Discovery work (segment/message testing) will yield higher learning rate than optimization within saturated segments."
+      ],
+      "signals": [],
+      "anti_signals": [],
+      "actions": [
+        "Map current market factors and identify which to eliminate/reduce/raise/create (ERRC grid).",
+        "Design experiments targeting new segments or novel value propositions.",
+        "Track leading indicators tied to new demand (e.g., qualified inbound from new segment, message resonance)."
+      ],
+      "failure_modes": [],
+      "tags": [],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_00000001",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.78,
+      "rationale": "Feedback Loop Optimization explains why reducing feedback latency prevents activity/proxy optimization and enables faster correction.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000002",
+      "from": "heuristic_000001",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.72,
+      "rationale": "Shortening loops and clarifying hypotheses operationalizes feedback-loop optimization in day-to-day execution.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000003",
+      "from": "mm_000002",
+      "to": "cs_000001",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "The case study exemplifies the predicted failure mode of feedback latency leading to activity optimization and quality drift.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000004",
+      "from": "person_000001",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.55,
+      "rationale": "Nikolai Yinger is cited as effective at feedback loops, serving as a reinforcing exemplar for the model.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000005",
+      "from": "person_000002",
+      "to": "mm_000001",
+      "rel": "contradicts",
+      "weight": 0.5,
+      "rationale": "Gene Chunyayev is cited as poor at feedback loops, functioning as a counterexample/negative instance relative to the model's practices.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000006",
+      "from": "person_000002",
+      "to": "person_000001",
+      "rel": "depends_on",
+      "weight": 0.35,
+      "rationale": "Gene is described in relation to having worked with Nikolai; the relationship context depends on Nikolai's presence as an entity.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000007",
+      "from": "mm_000002",
+      "to": "cs_000001",
+      "rel": "supports",
+      "weight": 0.75,
+      "rationale": "Weekly status updates create slow feedback, encouraging optimization for visible activity rather than outcomes.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000008",
+      "from": "heuristic_000001",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.8,
+      "rationale": "Shortening loops and clarifying hypotheses are direct tactics for optimizing feedback loops.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000009",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "contradicts",
+      "weight": 0.7,
+      "rationale": "Optimized feedback loops reduce latency and thereby reduce the bias toward activity over outcomes.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000010",
+      "from": "principle_000001",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Lead metrics increase feedback signal quality and speed, improving loop optimization.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000011",
+      "from": "principle_000001",
+      "to": "mm_000002",
+      "rel": "contradicts",
+      "weight": 0.65,
+      "rationale": "Using lead metrics reduces reliance on activity proxies that arise under slow feedback.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000012",
+      "from": "person_000001",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.55,
+      "rationale": "Nikolai Yinger is described as good at feedback loops, implying practice/advocacy of feedback loop optimization.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000013",
+      "from": "person_000003",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.5,
+      "rationale": "Bobby McFlyin' is described as bad at feedback loops, consistent with falling into activity-over-outcomes under slow feedback.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000014",
+      "from": "person_000003",
+      "to": "person_000001",
+      "rel": "often_confused_with",
+      "weight": 0.25,
+      "rationale": "Both worked together, but their feedback-loop competence differs; readers may conflate their approaches without clarification.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000015",
+      "from": "person_000004",
+      "to": "mm_000003",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Artem introduced the Blue Ocean concept to the organization/marketing function.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000016",
+      "from": "mm_000003",
+      "to": "mm_000001",
+      "rel": "supports",
+      "weight": 0.65,
+      "rationale": "Blue Ocean framing clarifies hypotheses and success criteria, improving the quality of feedback loop optimization.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000017",
+      "from": "concept_000001",
+      "to": "mm_000001",
+      "rel": "special_case_of",
+      "weight": 0.75,
+      "rationale": "Marketing feedback loops are a domain-specific instance of general feedback loop optimization.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000018",
+      "from": "mm_000003",
+      "to": "concept_000001",
+      "rel": "amplifies",
+      "weight": 0.6,
+      "rationale": "Blue Ocean provides a sharper strategic search space, increasing signal-to-noise in marketing feedback loops.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000019",
+      "from": "principle_000001",
+      "to": "concept_000001",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Effective marketing feedback loops rely on leading metrics rather than activity proxies.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000020",
+      "from": "mm_000002",
+      "to": "concept_000001",
+      "rel": "contradicts",
+      "weight": 0.6,
+      "rationale": "Feedback latency bias pushes teams toward reporting activity; marketing feedback loops require outcome-linked measurement to learn what works.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000021",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Optimizing feedback loops directly mitigates the bias toward activity over outcomes by tightening measurement and iteration.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000022",
+      "from": "question_000001",
+      "to": "mm_000001",
+      "rel": "depends_on",
+      "weight": 0.75,
+      "rationale": "The collaborator decision is best evaluated through the lens of feedback loop optimization (speed, signal quality, iteration).",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000023",
+      "from": "question_000001",
+      "to": "heuristic_000001",
+      "rel": "depends_on",
+      "weight": 0.7,
+      "rationale": "The decision criteria operationalize the heuristic: shorten the loop and clarify the hypothesis via a comparable pilot.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000024",
+      "from": "question_000001",
+      "to": "principle_000001",
+      "rel": "depends_on",
+      "weight": 0.7,
+      "rationale": "Selecting the collaborator should prioritize lead metrics over activity proxies when judging performance.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000025",
+      "from": "mm_000002",
+      "to": "cs_000001",
+      "rel": "supports",
+      "weight": 0.65,
+      "rationale": "Weekly status updates as a primary signal exemplify activity-over-outcomes driven by feedback latency bias.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000026",
+      "from": "cs_000001",
+      "to": "principle_000001",
+      "rel": "contradicts",
+      "weight": 0.7,
+      "rationale": "Using status updates as the primary signal substitutes activity proxies for lead metrics.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000027",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Feedback Loop Optimization emphasizes the importance of timely feedback, which aligns with the concept of Feedback Latency Bias that prioritizes activity over outcomes.",
+      "visibility": "private"
+    }
+  ],
+  "trees": []
+}
