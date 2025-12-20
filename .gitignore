@@ -4,3 +4,4 @@ venv/
 .venv/
 archive/
 lib/
+.env
