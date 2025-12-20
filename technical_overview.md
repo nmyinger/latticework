@@ -1,6 +1,6 @@
 # Project: Latticework
 
-A personal knowledge graph of mental models, plus decision trees, plus an AI assisted capture and organization loop. Output is a browsable “map of your mind” and a product ready dataset.
+A personal knowledge system for mental models, with a curated canonical graph, decision trees, and an AI assisted capture and organization loop. Output is a browsable graph view and a product ready dataset.
 
 ---
 
@@ -23,6 +23,15 @@ A personal knowledge graph of mental models, plus decision trees, plus an AI ass
 
 ---
 
+## 0.5 Operating approach
+
+* Canonical files (nodes, edges, trees) are the source of truth.
+* Graph JSON and search index files are build artifacts, rebuilt as needed.
+* Use progressive formalization: capture -> structured draft -> canon -> compiled graph.
+* Start with heuristic suggestions and search; add embeddings and UI polish later.
+
+---
+
 ## 1. Core concept: two layer storage
 
 ### Layer A: Capture stream (append only)
@@ -32,6 +41,7 @@ Raw thoughts as you write them. Minimal structure. Never delete.
 ### Layer B: Canonical graph (curated)
 
 Clean nodes + typed edges + decision trees. This is what gets published and productized.
+This is the source of truth; build outputs and UI views are derived from it.
 
 This separation is what keeps the system scalable.
 
@@ -305,6 +315,8 @@ For each new thought:
 
 ### 4.3 Minimal implementation choice
 
+Start with lexical-only matching; add embeddings once the corpus is large enough to justify it.
+
 * Store embeddings in a local sqlite db or a simple `embeddings.parquet`.
 * Use cosine similarity.
 
@@ -319,6 +331,8 @@ A build step reads:
 * `mind/nodes/*.md`
 * `mind/edges/edges.jsonl`
 * `mind/trees/*.yml`
+
+These outputs are derived artifacts, regenerated from canonical files.
 
 And outputs:
 
@@ -498,13 +512,13 @@ Build pipeline produces `graph.public.json` by filtering.
 
 ## 11. Implementation plan
 
-### Phase 1: Graph foundation (1–2 weekends)
+### Phase 1: Canon foundation (1–2 weekends)
 
 * Create repo + folder structure
 * Define node template
+* Add simple validation rules for required fields
 * Write 30 starter nodes and connect them manually
-* Implement `build_graph.py` to compile graph JSON
-* Implement web UI reading graph JSON
+* Implement `build_graph.py` to compile graph JSON and search index
 
 ### Phase 2: Capture + suggest (next)
 
@@ -524,7 +538,7 @@ Build pipeline produces `graph.public.json` by filtering.
 
 ### Phase 4: Public product
 
-* Publish `graph.public.json` + public UI
+* Build and publish the web UI reading `graph.public.json`
 * Add SEO: one page per node
 * Add “paths” and curated playbooks
 

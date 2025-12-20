@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "generated_at": "2025-12-20T05:22:20.814374+00:00",
+    "version": "0.1"
+  },
+  "nodes": [
+    {
+      "id": "mm_000001",
+      "type": "mental_model",
+      "title": "Geographical Orientation",
+      "summary": "Understanding the Earth's poles as points of reference for navigation and orientation.",
+      "mechanism": "The Earth is divided into two hemispheres, with the North Pole representing the northernmost point and the South Pole the southernmost point.",
+      "predictions": [
+        "Individuals will orient themselves based on the position of the poles.",
+        "Navigation systems will utilize the poles as reference points."
+      ],
+      "signals": [
+        "Use of compasses pointing north.",
+        "Maps showing north at the top."
+      ],
+      "anti_signals": [
+        "Confusion about directions in the Southern Hemisphere.",
+        "Misinterpretation of maps without clear orientation."
+      ],
+      "actions": [
+        "Use compasses for navigation.",
+        "Educate about the significance of poles in geography."
+      ],
+      "failure_modes": [
+        "Misleading navigation due to lack of understanding of poles.",
+        "Inaccurate maps leading to confusion."
+      ],
+      "tags": [
+        "geography",
+        "navigation",
+        "orientation"
+      ],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    },
+    {
+      "id": "mm_000002",
+      "type": "mental_model",
+      "title": "Equatorial Bias",
+      "summary": "The tendency to perceive regions south of the equator as less significant or developed compared to those in the northern hemisphere.",
+      "mechanism": "This bias arises from historical, economic, and cultural narratives that prioritize northern hemisphere perspectives.",
+      "predictions": [
+        "Individuals may underestimate the diversity and richness of cultures in Africa.",
+        "Decision-making may favor northern hemisphere countries in global contexts."
+      ],
+      "signals": [
+        "Disproportionate media coverage of northern hemisphere events.",
+        "Stereotypes about African countries being primarily war-torn or impoverished."
+      ],
+      "anti_signals": [
+        "Increased representation of African voices in media.",
+        "Recognition of African contributions to global culture and economy."
+      ],
+      "actions": [
+        "Seek diverse perspectives when learning about global issues.",
+        "Challenge stereotypes by highlighting positive stories from Africa."
+      ],
+      "failure_modes": [
+        "Reinforcement of existing biases through selective information consumption.",
+        "Ignoring the complexities of African nations and cultures."
+      ],
+      "tags": [
+        "bias",
+        "cognition",
+        "geography"
+      ],
+      "power_law_relevance": null,
+      "confidence": null,
+      "visibility": "private"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_00000001",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Understanding geographical orientation can help identify biases related to perceptions of regions.",
+      "visibility": "private"
+    },
+    {
+      "id": "e_00000002",
+      "from": "mm_000001",
+      "to": "mm_000002",
+      "rel": "supports",
+      "weight": 0.7,
+      "rationale": "Geographical orientation influences perceptions of regions relative to the equator, reinforcing the equatorial bias.",
+      "visibility": "private"
+    }
+  ],
+  "trees": []
+}
