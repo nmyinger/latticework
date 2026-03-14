@@ -4,3 +4,4 @@ venv/
 archive/
 lib/
 .env
+__pycache__/
